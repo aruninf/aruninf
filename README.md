@@ -61,3 +61,6 @@ PR, own the release pipeline, and keep quality consistent across projects.
 ---
 
 *Flutter · React Native · Native iOS · Native Android*
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
